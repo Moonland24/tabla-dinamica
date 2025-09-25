@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    transition: all 0.3s ease;
+    font-family: Arial, sans-serif;
+}
+
+.darkMode {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+.lightMode {
+    background-color: #ffffff;
+    color: #1a1a1a;
+}
+
+#darkLightToggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 20px;
+    background-color: transparent;
+    transition: transform 0.3s ease;
+}
+
+#darkLightToggle:hover {
+    transform: scale(1.1);
+}
+
+.darkMode #darkLightToggle {
+    background-color: #333;
+    color: #fff;
+}
+
+.lightMode #darkLightToggle {
+    background-color: #f0f0f0;
+    color: #000;
+}
+
+/* Estilos para la tabla */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.darkMode th {
+    background-color: #333;
+    color: white;
+}
+
+.lightMode th {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+/* Estilos para el botón de añadir */
+#btnAnadir {
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.darkMode #btnAnadir {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.lightMode #btnAnadir {
+    background-color: #45a049;
+    color: white;
+}
+
+#btnAnadir:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
